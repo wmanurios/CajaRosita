@@ -88,16 +88,22 @@ public class Ejercicio02 implements ActionListener {
 		btnNewButton.setBounds(335, 7, 89, 23);
 		frmLibreriaByManu.getContentPane().add(btnNewButton);
 		
-		btnNewButton_1 = new JButton("Borrar");
+		btnNewButton_1 = new JButton("Limpiar");
+		btnNewButton_1.addActionListener(this);
 		btnNewButton_1.setBounds(335, 42, 89, 23);
 		frmLibreriaByManu.getContentPane().add(btnNewButton_1);
 	}
 
 	public void actionPerformed(ActionEvent e) {
+		if (e.getSource() == btnNewButton_1) {
+			do_btnNewButton_1_actionPerformed(e);
+		}
 		if (e.getSource() == btnNewButton) {
 			do_btnNewButton_actionPerformed(e);
 		}
 	}
 	protected static void do_btnNewButton_actionPerformed(ActionEvent e) {
+	}
+	protected static void do_btnNewButton_1_actionPerformed(ActionEvent e) {
 	}
 }
