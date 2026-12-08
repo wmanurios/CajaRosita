@@ -74,12 +74,12 @@ public class Ejercicio01 implements ActionListener {
 		txtCantidad.setBounds(59, 36, 86, 20);
 		frmTienda.getContentPane().add(txtCantidad);
 		
-		btnProcesar = new JButton("Procesar");
+		btnProcesar = new JButton("Gestionar");
 		btnProcesar.addActionListener(this);
 		btnProcesar.setBounds(335, 7, 89, 23);
 		frmTienda.getContentPane().add(btnProcesar);
 		
-		btnBorrar = new JButton("Limpiar");
+		btnBorrar = new JButton("Eliminar");
 		btnBorrar.addActionListener(this);
 		btnBorrar.setBounds(335, 32, 89, 23);
 		frmTienda.getContentPane().add(btnBorrar);
